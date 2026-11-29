@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.20",
-    "build": 20,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/fitness-20/app-release.apk",
-    "sha256": "110a5c5c2693b0e8773570a2a8eb5c33edae5e6bcf5052c87e986879d9cff0d0",
-    "notes": "New features "
+    "version": "1.0.23",
+    "build": 23,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/fitness-23/app-release.apk",
+    "sha256": "e99c120354b7e1d444678f5fecca91eaddd065aab4b4c2bdf3a9c92eaeaec25c",
+    "notes": "Naye features aur behtari"
   },
   "windows": {
-    "version": "1.0.20",
-    "build": 20,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/fitness-20/HannaFitness-Setup.exe",
-    "sha256": "49cf5d8f8aa50b6c20a52350ba33935841391a3edb9b89623ed516b111e9d2d4",
-    "notes": "New features "
+    "version": "1.0.23",
+    "build": 23,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/fitness-23/HannaFitness-Setup.exe",
+    "sha256": "118b0cac379bd09a728575ddd25ed80c1363be0e81fda0272beb3a472f95803b",
+    "notes": "Naye features aur behtari"
   },
   "min_build": 0
 }
