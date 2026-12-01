@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.29",
-    "build": 29,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/fitness-29/app-release.apk",
-    "sha256": "c0211bb3ab28aac5ef6bbf8b078aef118ca5d7b45075e919d5f90e91353b55dc",
-    "notes": "Biometric machine add "
+    "version": "1.0.42",
+    "build": 42,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/fitness-42/app-release.apk",
+    "sha256": "fc1d191f72de2522da35b0064ceab656cedc142df4f2e5eb1c6c080e47d68a10",
+    "notes": "Naye features aur behtari"
   },
   "windows": {
-    "version": "1.0.29",
-    "build": 29,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/fitness-29/HannaFitness-Setup.exe",
-    "sha256": "ceece3ac500197981f3e170846d34df05ec0b6885935c056ba7d29b3119f6ab4",
-    "notes": "Biometric machine add "
+    "version": "1.0.42",
+    "build": 42,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/fitness-42/HannaFitness-Setup.exe",
+    "sha256": "12e73ff278b2413383dc3c296f8929fe94ef962d51a11a4a56e3122724690061",
+    "notes": "Naye features aur behtari"
   },
   "min_build": 0
 }
