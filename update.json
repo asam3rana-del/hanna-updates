@@ -1,16 +1,16 @@
 {
   "android": {
-    "version": "1.0.82",
-    "build": 82,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/build-82/app-release.apk",
-    "sha256": "aab3ba86435fe67dd70ab885c1abf5ec226e71308dd4bc9de9df948cbbde1efa",
+    "version": "1.0.84",
+    "build": 84,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/build-84/app-release.apk",
+    "sha256": "4b56627b54eb0281788d97971fe4e725ec53afccae4994506e2945c45da623a9",
     "notes": "Naye features aur behtari"
   },
   "windows": {
-    "version": "1.0.82",
-    "build": 82,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/build-82/Hanna-Installment-Setup.exe",
-    "sha256": "59607e6963f39d56299461b31197df53847a0844da869ab1aa169ce3e4500f06",
+    "version": "1.0.84",
+    "build": 84,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/build-84/Hanna-Installment-Setup.exe",
+    "sha256": "57850c64ba358e99476fa5a9ef92c89da9d1a7182c5a1496df4a0ce6fd2b46fb",
     "notes": "Naye features aur behtari"
   },
   "min_build": 0
