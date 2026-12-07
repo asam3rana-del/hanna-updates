@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.0",
-    "build": 0,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases",
-    "sha256": "",
-    "notes": "Hanna Committee — pehla update Build (publish_update) khud likhega"
+    "version": "1.0.6",
+    "build": 6,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/committee-build-6/app-release.apk",
+    "sha256": "cea98e1f0fedc3a4ea2803ce5ef32af0e44525760f71ed39017dfeabc34ebb2c",
+    "notes": "Naye features aur behtari"
   },
   "windows": {
-    "version": "1.0.0",
-    "build": 0,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases",
-    "sha256": "",
-    "notes": "Hanna Committee — pehla update Build (publish_update) khud likhega"
+    "version": "1.0.6",
+    "build": 6,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/committee-build-6/Hanna-Committee-Setup.exe",
+    "sha256": "50d292979cd74680fb60b512668fdb91323ef9e57d9897691a91da8ebad9a5e7",
+    "notes": "Naye features aur behtari"
   },
   "min_build": 0
 }
