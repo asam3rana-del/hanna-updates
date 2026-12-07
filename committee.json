@@ -1,0 +1,17 @@
+{
+  "android": {
+    "version": "1.0.0",
+    "build": 0,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases",
+    "sha256": "",
+    "notes": "Hanna Committee — pehla update Build (publish_update) khud likhega"
+  },
+  "windows": {
+    "version": "1.0.0",
+    "build": 0,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases",
+    "sha256": "",
+    "notes": "Hanna Committee — pehla update Build (publish_update) khud likhega"
+  },
+  "min_build": 0
+}
