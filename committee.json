@@ -1,16 +1,16 @@
 {
   "android": {
-    "version": "1.0.16",
-    "build": 16,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/committee-build-16/app-release.apk",
-    "sha256": "79889aae2943a09c5702737afdfe37ed2eae40890a63ff900d0fd1cc25112ff6",
+    "version": "1.0.18",
+    "build": 18,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/committee-build-18/app-release.apk",
+    "sha256": "f3d7d665ac010f3c691866498a40c9d8170fcaa6d1e9a68b803f3f9dec96308a",
     "notes": "Naye features aur behtari"
   },
   "windows": {
-    "version": "1.0.16",
-    "build": 16,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/committee-build-16/Hanna-Auction-Setup.exe",
-    "sha256": "cad93978c2a7e2af7aa2774fc41cc9e05e0b37f69857d7e2350880ed65498d60",
+    "version": "1.0.18",
+    "build": 18,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/committee-build-18/Hanna-Auction-Setup.exe",
+    "sha256": "7f68289647d532ea46494cd73e0fb7031647f27df5b7cfdc053f22d9507bf727",
     "notes": "Naye features aur behtari"
   },
   "min_build": 0
