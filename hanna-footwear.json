@@ -1,0 +1,17 @@
+{
+  "android": {
+    "version": "1.0.15",
+    "build": 15,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/footwear-15/app-release.apk",
+    "sha256": "7099f35588fe62401cc7e602819ee9888b91440e8a8b3f85291c733bbc00b86d",
+    "notes": ""
+  },
+  "windows": {
+    "version": "1.0.15",
+    "build": 15,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/footwear-15/HannaFootwear-Setup.exe",
+    "sha256": "209591fed33ebe8008b0630b99c7738901ce2c47f0d43aaff4f0aed2bb7abf99",
+    "notes": ""
+  },
+  "min_build": 0
+}
