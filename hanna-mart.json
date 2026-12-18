@@ -1,0 +1,17 @@
+{
+  "android": {
+    "version": "1.0.8",
+    "build": 8,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/mart-build-8/app-release.apk",
+    "sha256": "83435a65152306e12426e8fb67ec4bdaad2c4641a3f8c9435548c582efdd3e2f",
+    "notes": ""
+  },
+  "windows": {
+    "version": "1.0.8",
+    "build": 8,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/mart-build-8/Hanna-Mart-Setup.exe",
+    "sha256": "bd4aad4db87bca60f37e46d3ab93f875ac342f36e1fb2296ae1b85768e0faadc",
+    "notes": ""
+  },
+  "min_build": 0
+}
