@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.5",
-    "build": 5,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/garments-5/app-release.apk",
-    "sha256": "8da487576cb18065bed2e5d7f111bb48fa76804fe286a594dd310180d1fe7890",
-    "notes": "Naya dashboard. Kharcha aur cash ki apni categories. Size exchange ab ek saath mehfooz (adhoora nahi rehta). Exchange mein 2 ya zyada adad ka munafa durust. Naye item ka barcode purane item ko nahi mitata."
+    "version": "1.0.8",
+    "build": 8,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/garments-8/app-release.apk",
+    "sha256": "f9795bfcbcd308981028a52f77a7b898d67e295af93b9e27aab69c3c9cb26458",
+    "notes": "License lagate hi app khud khulti hai. Size exchange ka rate (discount / wholesale) durust. Size-wise sale report discount ke baad. Cloud sync ab ek entry par nahi rukta."
   },
   "windows": {
-    "version": "1.0.5",
-    "build": 5,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/garments-5/HannaGarments-Setup.exe",
-    "sha256": "dba86c661c246f53528a92fbcbab529c650739fdbde8f918b2a09477251b1dfc",
-    "notes": "Naya dashboard. Kharcha aur cash ki apni categories. Size exchange ab ek saath mehfooz (adhoora nahi rehta). Exchange mein 2 ya zyada adad ka munafa durust. Naye item ka barcode purane item ko nahi mitata."
+    "version": "1.0.8",
+    "build": 8,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/garments-8/HannaGarments-Setup.exe",
+    "sha256": "51ecb4b7e83545379411413a6a9c0bded79708b715d220213ea84ee32189553c",
+    "notes": "License lagate hi app khud khulti hai. Size exchange ka rate (discount / wholesale) durust. Size-wise sale report discount ke baad. Cloud sync ab ek entry par nahi rukta."
   },
   "min_build": 0
 }
