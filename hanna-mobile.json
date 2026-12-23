@@ -1,0 +1,17 @@
+{
+  "android": {
+    "version": "1.0.8",
+    "build": 8,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/mobile-8/app-release.apk",
+    "sha256": "70367aa4ba1c4f9c71ed9565aab08e7107b9d751b11d6a4b179cc3479db69ef1",
+    "notes": "License lagate hi app khud khulti hai, band kar ke dobara kholni nahi parti."
+  },
+  "windows": {
+    "version": "1.0.8",
+    "build": 8,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/mobile-8/HannaMobilePOS-Setup.exe",
+    "sha256": "d8a698d919f8cf73a9a39567cd6b394674177bcb4d0fb0ba06ffce83dff073bc",
+    "notes": "License lagate hi app khud khulti hai, band kar ke dobara kholni nahi parti."
+  },
+  "min_build": 0
+}
