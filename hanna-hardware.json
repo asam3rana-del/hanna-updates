@@ -1,0 +1,17 @@
+{
+  "android": {
+    "version": "1.0.6",
+    "build": 6,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/hardware-6/app-release.apk",
+    "sha256": "13b49589b5883149c9edcc5fd6a3d16a18b5345da769f9fad1e63a330c7d43d8",
+    "notes": "License lagate hi app khud khulti hai, band kar ke dobara kholni nahi parti."
+  },
+  "windows": {
+    "version": "1.0.6",
+    "build": 6,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/hardware-6/HannaHardwarePOS-Setup.exe",
+    "sha256": "b670217a5668356f8496c2884535ceeee5c4e997fb7cb8eb3b3a6604f8afc372",
+    "notes": "License lagate hi app khud khulti hai, band kar ke dobara kholni nahi parti."
+  },
+  "min_build": 0
+}
