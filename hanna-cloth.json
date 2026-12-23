@@ -1,0 +1,17 @@
+{
+  "android": {
+    "version": "1.0.12",
+    "build": 12,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/cloth-12/app-release.apk",
+    "sha256": "19a2fe8e1ac42eb5a4de98a2d087c3e2141314d6516fa41a0804fdb742976cee",
+    "notes": "App ke andar update ka system. License lagate hi app khud khulti hai. Exchange ka rate durust. Cloud sync ab ek entry par nahi rukta."
+  },
+  "windows": {
+    "version": "1.0.12",
+    "build": 12,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/cloth-12/HannaCloth-Setup.exe",
+    "sha256": "79579b015db26e27311ad56cfcd31682a6a98c614603d00583b4c9245e14c14a",
+    "notes": "App ke andar update ka system. License lagate hi app khud khulti hai. Exchange ka rate durust. Cloud sync ab ek entry par nahi rukta."
+  },
+  "min_build": 0
+}
