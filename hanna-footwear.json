@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.44",
-    "build": 44,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/footwear-44/app-release.apk",
-    "sha256": "6030716c23dc2a4ad620cca243dae30de7b60c1e14a81ae3862f80bcc54a9030",
-    "notes": "Size exchange ab ek saath mehfooz (adhoora nahi rehta). Exchange mein 2 ya zyada adad ka munafa durust. Naye item ka barcode purane item ko nahi mitata."
+    "version": "1.0.47",
+    "build": 47,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/footwear-47/app-release.apk",
+    "sha256": "7448df6c73642fd585b86ca043a5ab7b7273668ddf6d4586aaf7e542faf97d19",
+    "notes": "License lagate hi app khud khulti hai. Size exchange ka rate (discount / wholesale) durust. Size-wise sale report discount ke baad. Cloud sync ab ek entry par nahi rukta."
   },
   "windows": {
-    "version": "1.0.44",
-    "build": 44,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/footwear-44/HannaFootwear-Setup.exe",
-    "sha256": "a8e256c6afe7cb9134ce8035ad38bdd80ff24e38ac33e1170b31c1fe88fa931c",
-    "notes": "Size exchange ab ek saath mehfooz (adhoora nahi rehta). Exchange mein 2 ya zyada adad ka munafa durust. Naye item ka barcode purane item ko nahi mitata."
+    "version": "1.0.47",
+    "build": 47,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/footwear-47/HannaFootwear-Setup.exe",
+    "sha256": "7465cb7a09e664da1fe267e8eea475b2183f55a29edbf35da069f55b702bc35c",
+    "notes": "License lagate hi app khud khulti hai. Size exchange ka rate (discount / wholesale) durust. Size-wise sale report discount ke baad. Cloud sync ab ek entry par nahi rukta."
   },
   "min_build": 0
 }
