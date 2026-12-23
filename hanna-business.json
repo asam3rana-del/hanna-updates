@@ -1,0 +1,17 @@
+{
+  "android": {
+    "version": "1.0.7",
+    "build": 7,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/business-7/app-release.apk",
+    "sha256": "999740fb29878558ab513b9bb601533d7e36488a58a6b49f7176e1bb3884562a",
+    "notes": "Naya dashboard. Kharcha aur cash ki apni categories. Exchange aur naye item zyada mehfooz. Exchange mein 2 ya zyada adad ka munafa durust."
+  },
+  "windows": {
+    "version": "1.0.7",
+    "build": 7,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/business-7/HannaBusiness-Setup.exe",
+    "sha256": "8114e654b2030f6f657d6c75952b154cf3ba91549662f7475a28f02a90045992",
+    "notes": "Naya dashboard. Kharcha aur cash ki apni categories. Exchange aur naye item zyada mehfooz. Exchange mein 2 ya zyada adad ka munafa durust."
+  },
+  "min_build": 0
+}
