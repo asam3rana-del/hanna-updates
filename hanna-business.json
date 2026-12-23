@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.7",
-    "build": 7,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/business-7/app-release.apk",
-    "sha256": "999740fb29878558ab513b9bb601533d7e36488a58a6b49f7176e1bb3884562a",
-    "notes": "Naya dashboard. Kharcha aur cash ki apni categories. Exchange aur naye item zyada mehfooz. Exchange mein 2 ya zyada adad ka munafa durust."
+    "version": "1.0.9",
+    "build": 9,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/business-9/app-release.apk",
+    "sha256": "644f4a907ebb97baa3e4cbaaaf9c138f3401277420f6d130d8584454c76bf657",
+    "notes": "Exchange ka rate (discount / wholesale) durust. Size-wise sale report discount ke baad. Cloud sync ab ek entry par nahi rukta."
   },
   "windows": {
-    "version": "1.0.7",
-    "build": 7,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/business-7/HannaBusiness-Setup.exe",
-    "sha256": "8114e654b2030f6f657d6c75952b154cf3ba91549662f7475a28f02a90045992",
-    "notes": "Naya dashboard. Kharcha aur cash ki apni categories. Exchange aur naye item zyada mehfooz. Exchange mein 2 ya zyada adad ka munafa durust."
+    "version": "1.0.9",
+    "build": 9,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/business-9/HannaBusiness-Setup.exe",
+    "sha256": "f337e098336a368c4b91c4319461e0170c4bbdef0081bd3edd415d00a003c49a",
+    "notes": "Exchange ka rate (discount / wholesale) durust. Size-wise sale report discount ke baad. Cloud sync ab ek entry par nahi rukta."
   },
   "min_build": 0
 }
