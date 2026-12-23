@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.41",
-    "build": 41,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/footwear-41/app-release.apk",
-    "sha256": "6830d29e6a5d4db21e8851700133e03e216a5342933677b6cceebd798aecc014",
-    "notes": ""
+    "version": "1.0.44",
+    "build": 44,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/footwear-44/app-release.apk",
+    "sha256": "6030716c23dc2a4ad620cca243dae30de7b60c1e14a81ae3862f80bcc54a9030",
+    "notes": "Size exchange ab ek saath mehfooz (adhoora nahi rehta). Exchange mein 2 ya zyada adad ka munafa durust. Naye item ka barcode purane item ko nahi mitata."
   },
   "windows": {
-    "version": "1.0.41",
-    "build": 41,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/footwear-41/HannaFootwear-Setup.exe",
-    "sha256": "6c255e128ee5fc38d821609310e619795d0bce31e79ffd8942d0791063be1b92",
-    "notes": ""
+    "version": "1.0.44",
+    "build": 44,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/footwear-44/HannaFootwear-Setup.exe",
+    "sha256": "a8e256c6afe7cb9134ce8035ad38bdd80ff24e38ac33e1170b31c1fe88fa931c",
+    "notes": "Size exchange ab ek saath mehfooz (adhoora nahi rehta). Exchange mein 2 ya zyada adad ka munafa durust. Naye item ka barcode purane item ko nahi mitata."
   },
   "min_build": 0
 }
