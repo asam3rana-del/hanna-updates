@@ -1,0 +1,17 @@
+{
+  "android": {
+    "version": "1.0.5",
+    "build": 5,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/garments-5/app-release.apk",
+    "sha256": "8da487576cb18065bed2e5d7f111bb48fa76804fe286a594dd310180d1fe7890",
+    "notes": "Naya dashboard. Kharcha aur cash ki apni categories. Size exchange ab ek saath mehfooz (adhoora nahi rehta). Exchange mein 2 ya zyada adad ka munafa durust. Naye item ka barcode purane item ko nahi mitata."
+  },
+  "windows": {
+    "version": "1.0.5",
+    "build": 5,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/garments-5/HannaGarments-Setup.exe",
+    "sha256": "dba86c661c246f53528a92fbcbab529c650739fdbde8f918b2a09477251b1dfc",
+    "notes": "Naya dashboard. Kharcha aur cash ki apni categories. Size exchange ab ek saath mehfooz (adhoora nahi rehta). Exchange mein 2 ya zyada adad ka munafa durust. Naye item ka barcode purane item ko nahi mitata."
+  },
+  "min_build": 0
+}
