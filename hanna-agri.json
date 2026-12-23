@@ -1,0 +1,17 @@
+{
+  "android": {
+    "version": "1.0.3",
+    "build": 3,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/agri-3/app-release.apk",
+    "sha256": "cf921c78a574305596d45c476207ca744c426b261aa4428b6f592182dde3eade",
+    "notes": "License lagate hi app khud khulti hai, band kar ke dobara kholni nahi parti."
+  },
+  "windows": {
+    "version": "1.0.3",
+    "build": 3,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/agri-3/HannaAgriPOS-Setup.exe",
+    "sha256": "3f209ce0219e89eb73684c488ce37e1e0962aec7f139db4952e562b001b7b6f6",
+    "notes": "License lagate hi app khud khulti hai, band kar ke dobara kholni nahi parti."
+  },
+  "min_build": 0
+}
