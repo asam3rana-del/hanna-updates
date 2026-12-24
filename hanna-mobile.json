@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.8",
-    "build": 8,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/mobile-8/app-release.apk",
-    "sha256": "70367aa4ba1c4f9c71ed9565aab08e7107b9d751b11d6a4b179cc3479db69ef1",
-    "notes": "License lagate hi app khud khulti hai, band kar ke dobara kholni nahi parti."
+    "version": "1.0.12",
+    "build": 12,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/mobile-12/app-release.apk",
+    "sha256": "58198a9b4492d83d2b623adc0bce97e9099bc2fc242b928ab67cdc55d12d4cc1",
+    "notes": "Reports aur bill save bohat tez. Bijli jane par kaam adhoora nahi rehta. Update se pehle data ki copy khud banti hai. PC cloud sync behtar: cloud sync wale PC ko update ke baad ek dafa Staff Phones / PC screen se dobara manzoor karein."
   },
   "windows": {
-    "version": "1.0.8",
-    "build": 8,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/mobile-8/HannaMobilePOS-Setup.exe",
-    "sha256": "d8a698d919f8cf73a9a39567cd6b394674177bcb4d0fb0ba06ffce83dff073bc",
-    "notes": "License lagate hi app khud khulti hai, band kar ke dobara kholni nahi parti."
+    "version": "1.0.12",
+    "build": 12,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/mobile-12/HannaMobilePOS-Setup.exe",
+    "sha256": "580c41a68814a098fede4bfd9f7262f6b3855e05e02e9d09c7f8f4c6d783615b",
+    "notes": "Reports aur bill save bohat tez. Bijli jane par kaam adhoora nahi rehta. Update se pehle data ki copy khud banti hai. PC cloud sync behtar: cloud sync wale PC ko update ke baad ek dafa Staff Phones / PC screen se dobara manzoor karein."
   },
   "min_build": 0
 }
