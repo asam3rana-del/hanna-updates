@@ -1,0 +1,17 @@
+{
+  "android": {
+    "version": "1.0.868",
+    "build": 868,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-868/app-release.apk",
+    "sha256": "5df190f73da1ed22c240abb00c147cd37898c08a30d18da29b86310c4f10b5cf",
+    "notes": ""
+  },
+  "windows": {
+    "version": "1.0.868",
+    "build": 868,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-868/Hanna-POS-Setup.exe",
+    "sha256": "83bb9e09c4731dee759a8eef43ad6dccc230aaef31fa7d19e0e1898e98bf1b24",
+    "notes": ""
+  },
+  "min_build": 0
+}
