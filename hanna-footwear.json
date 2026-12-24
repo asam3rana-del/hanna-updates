@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.47",
-    "build": 47,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/footwear-47/app-release.apk",
-    "sha256": "7448df6c73642fd585b86ca043a5ab7b7273668ddf6d4586aaf7e542faf97d19",
-    "notes": "License lagate hi app khud khulti hai. Size exchange ka rate (discount / wholesale) durust. Size-wise sale report discount ke baad. Cloud sync ab ek entry par nahi rukta."
+    "version": "1.0.51",
+    "build": 51,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/footwear-51/app-release.apk",
+    "sha256": "05c04e4caf2fb46299ffb298b0435a070c14e33674846b9b34242c5957549d6c",
+    "notes": "Reports aur bill save bohat tez. Bijli jane par kaam adhoora nahi rehta. Update se pehle data ki copy khud banti hai. PC cloud sync behtar: cloud sync wale PC ko update ke baad ek dafa Staff Phones / PC screen se dobara manzoor karein."
   },
   "windows": {
-    "version": "1.0.47",
-    "build": 47,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/footwear-47/HannaFootwear-Setup.exe",
-    "sha256": "7465cb7a09e664da1fe267e8eea475b2183f55a29edbf35da069f55b702bc35c",
-    "notes": "License lagate hi app khud khulti hai. Size exchange ka rate (discount / wholesale) durust. Size-wise sale report discount ke baad. Cloud sync ab ek entry par nahi rukta."
+    "version": "1.0.51",
+    "build": 51,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/footwear-51/HannaFootwear-Setup.exe",
+    "sha256": "4adb92349a83285c8758298eb30c56af663794d6d7ed3f82d0b9fc8a42047144",
+    "notes": "Reports aur bill save bohat tez. Bijli jane par kaam adhoora nahi rehta. Update se pehle data ki copy khud banti hai. PC cloud sync behtar: cloud sync wale PC ko update ke baad ek dafa Staff Phones / PC screen se dobara manzoor karein."
   },
   "min_build": 0
 }
