@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.9",
-    "build": 9,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/business-9/app-release.apk",
-    "sha256": "644f4a907ebb97baa3e4cbaaaf9c138f3401277420f6d130d8584454c76bf657",
-    "notes": "Exchange ka rate (discount / wholesale) durust. Size-wise sale report discount ke baad. Cloud sync ab ek entry par nahi rukta."
+    "version": "1.0.13",
+    "build": 13,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/business-13/app-release.apk",
+    "sha256": "bb2699b5e6dde67534ac2e5e7ef70e4acd0a98c8ee66b28aa0692604cd51c703",
+    "notes": "Reports aur bill save bohat tez. Bijli jane par kaam adhoora nahi rehta. Update se pehle data ki copy khud banti hai. PC cloud sync behtar: cloud sync wale PC ko update ke baad ek dafa Staff Phones / PC screen se dobara manzoor karein."
   },
   "windows": {
-    "version": "1.0.9",
-    "build": 9,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/business-9/HannaBusiness-Setup.exe",
-    "sha256": "f337e098336a368c4b91c4319461e0170c4bbdef0081bd3edd415d00a003c49a",
-    "notes": "Exchange ka rate (discount / wholesale) durust. Size-wise sale report discount ke baad. Cloud sync ab ek entry par nahi rukta."
+    "version": "1.0.13",
+    "build": 13,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/business-13/HannaBusiness-Setup.exe",
+    "sha256": "5ffc4ab784f5705e3f2aeda6ef9373f4b23dac51d9a348bde3cd5f3ad25d048d",
+    "notes": "Reports aur bill save bohat tez. Bijli jane par kaam adhoora nahi rehta. Update se pehle data ki copy khud banti hai. PC cloud sync behtar: cloud sync wale PC ko update ke baad ek dafa Staff Phones / PC screen se dobara manzoor karein."
   },
   "min_build": 0
 }
