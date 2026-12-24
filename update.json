@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.97",
-    "build": 97,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/build-97/app-release.apk",
-    "sha256": "4708bd6ae8be2c6e1c9d0103eb36d6d457ea9bf243e1acb0d10c2bf290345708",
-    "notes": "Naye features aur behtari"
+    "version": "1.0.102",
+    "build": 102,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/build-102/app-release.apk",
+    "sha256": "4eb86b2e7ad49f85cfae0b66483eb9c4132218be393580797b888a2958e8b416",
+    "notes": "Customer search behtar: naam, phone (0300 / +92 / Urdu hindse), CNIC se foran milta hai; PC par Settings aur scroll behtar; sync behtar."
   },
   "windows": {
-    "version": "1.0.97",
-    "build": 97,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/build-97/Hanna-Installment-Setup.exe",
-    "sha256": "01304d9f62598d9e3d604c37d8e52dbac4b1dd0d8e8be0fa25f70aecd701a7c3",
-    "notes": "Naye features aur behtari"
+    "version": "1.0.102",
+    "build": 102,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/build-102/Hanna-Installment-Setup.exe",
+    "sha256": "7c4683ee0de547a5d965d32702ead1dbfcfc90e605cf7fc480af5859cad90927",
+    "notes": "Customer search behtar: naam, phone (0300 / +92 / Urdu hindse), CNIC se foran milta hai; PC par Settings aur scroll behtar; sync behtar."
   },
   "min_build": 0
 }
