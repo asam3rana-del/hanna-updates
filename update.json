@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.102",
-    "build": 102,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/build-102/app-release.apk",
-    "sha256": "4eb86b2e7ad49f85cfae0b66483eb9c4132218be393580797b888a2958e8b416",
-    "notes": "Customer search behtar: naam, phone (0300 / +92 / Urdu hindse), CNIC se foran milta hai; PC par Settings aur scroll behtar; sync behtar."
+    "version": "1.0.104",
+    "build": 104,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/build-104/app-release.apk",
+    "sha256": "7f2175dbd8ca9901b85c89d27c6ee2da8bd5b5b7971f473fc209bd091a3d7fb6",
+    "notes": "Raseed (WhatsApp aur PDF) mein ab customer ka Khata No bhi; customer search behtar (naam, phone, CNIC)."
   },
   "windows": {
-    "version": "1.0.102",
-    "build": 102,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/build-102/Hanna-Installment-Setup.exe",
-    "sha256": "7c4683ee0de547a5d965d32702ead1dbfcfc90e605cf7fc480af5859cad90927",
-    "notes": "Customer search behtar: naam, phone (0300 / +92 / Urdu hindse), CNIC se foran milta hai; PC par Settings aur scroll behtar; sync behtar."
+    "version": "1.0.104",
+    "build": 104,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/build-104/Hanna-Installment-Setup.exe",
+    "sha256": "8b1fe79339aed18447400933550670c797fd57dc111e6ef96cc21f946e23c478",
+    "notes": "Raseed (WhatsApp aur PDF) mein ab customer ka Khata No bhi; customer search behtar (naam, phone, CNIC)."
   },
   "min_build": 0
 }
