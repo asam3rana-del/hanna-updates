@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.12",
-    "build": 12,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/cloth-12/app-release.apk",
-    "sha256": "19a2fe8e1ac42eb5a4de98a2d087c3e2141314d6516fa41a0804fdb742976cee",
-    "notes": "App ke andar update ka system. License lagate hi app khud khulti hai. Exchange ka rate durust. Cloud sync ab ek entry par nahi rukta."
+    "version": "1.0.16",
+    "build": 16,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/cloth-16/app-release.apk",
+    "sha256": "440f48bd2920f205a8893bc5c98f685e511ace8cfb7d0e3a02f132fe4ec4b788",
+    "notes": "Reports aur bill save bohat tez. Bijli jane par kaam adhoora nahi rehta. Update se pehle data ki copy khud banti hai. PC cloud sync behtar: cloud sync wale PC ko update ke baad ek dafa Staff Phones / PC screen se dobara manzoor karein."
   },
   "windows": {
-    "version": "1.0.12",
-    "build": 12,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/cloth-12/HannaCloth-Setup.exe",
-    "sha256": "79579b015db26e27311ad56cfcd31682a6a98c614603d00583b4c9245e14c14a",
-    "notes": "App ke andar update ka system. License lagate hi app khud khulti hai. Exchange ka rate durust. Cloud sync ab ek entry par nahi rukta."
+    "version": "1.0.16",
+    "build": 16,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/cloth-16/HannaCloth-Setup.exe",
+    "sha256": "105978e05553f467dd6e96f9c4e1e3b04ba6806e289687d14c06334448a28411",
+    "notes": "Reports aur bill save bohat tez. Bijli jane par kaam adhoora nahi rehta. Update se pehle data ki copy khud banti hai. PC cloud sync behtar: cloud sync wale PC ko update ke baad ek dafa Staff Phones / PC screen se dobara manzoor karein."
   },
   "min_build": 0
 }
