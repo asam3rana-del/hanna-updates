@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.51",
-    "build": 51,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/footwear-51/app-release.apk",
-    "sha256": "05c04e4caf2fb46299ffb298b0435a070c14e33674846b9b34242c5957549d6c",
-    "notes": "Reports aur bill save bohat tez. Bijli jane par kaam adhoora nahi rehta. Update se pehle data ki copy khud banti hai. PC cloud sync behtar: cloud sync wale PC ko update ke baad ek dafa Staff Phones / PC screen se dobara manzoor karein."
+    "version": "1.0.53",
+    "build": 53,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/footwear-53/app-release.apk",
+    "sha256": "c9a04a981ad093ea5fa2e8c18ac49a9ca3b2135059bbb1b26909b52e7dd11d2d",
+    "notes": "Article add karte waqt apna naya rang aur naya size banayein, aage ke liye yaad rehta hai. Items ke + se bhi rang aur size wala form khulta hai."
   },
   "windows": {
-    "version": "1.0.51",
-    "build": 51,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/footwear-51/HannaFootwear-Setup.exe",
-    "sha256": "4adb92349a83285c8758298eb30c56af663794d6d7ed3f82d0b9fc8a42047144",
-    "notes": "Reports aur bill save bohat tez. Bijli jane par kaam adhoora nahi rehta. Update se pehle data ki copy khud banti hai. PC cloud sync behtar: cloud sync wale PC ko update ke baad ek dafa Staff Phones / PC screen se dobara manzoor karein."
+    "version": "1.0.53",
+    "build": 53,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/footwear-53/HannaFootwear-Setup.exe",
+    "sha256": "e6805aae06d7dffef97e642c691f2ba1b11304043c61fc67183755fca41d101d",
+    "notes": "Article add karte waqt apna naya rang aur naya size banayein, aage ke liye yaad rehta hai. Items ke + se bhi rang aur size wala form khulta hai."
   },
   "min_build": 0
 }
