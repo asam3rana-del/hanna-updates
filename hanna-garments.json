@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.8",
-    "build": 8,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/garments-8/app-release.apk",
-    "sha256": "f9795bfcbcd308981028a52f77a7b898d67e295af93b9e27aab69c3c9cb26458",
-    "notes": "License lagate hi app khud khulti hai. Size exchange ka rate (discount / wholesale) durust. Size-wise sale report discount ke baad. Cloud sync ab ek entry par nahi rukta."
+    "version": "1.0.12",
+    "build": 12,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/garments-12/app-release.apk",
+    "sha256": "bc347f07057cb6633e99e4d46c962d7800bb818c47e056a1e95b1a005de9494c",
+    "notes": "Reports aur bill save bohat tez. Bijli jane par kaam adhoora nahi rehta. Update se pehle data ki copy khud banti hai. PC cloud sync behtar: cloud sync wale PC ko update ke baad ek dafa Staff Phones / PC screen se dobara manzoor karein."
   },
   "windows": {
-    "version": "1.0.8",
-    "build": 8,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/garments-8/HannaGarments-Setup.exe",
-    "sha256": "51ecb4b7e83545379411413a6a9c0bded79708b715d220213ea84ee32189553c",
-    "notes": "License lagate hi app khud khulti hai. Size exchange ka rate (discount / wholesale) durust. Size-wise sale report discount ke baad. Cloud sync ab ek entry par nahi rukta."
+    "version": "1.0.12",
+    "build": 12,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/garments-12/HannaGarments-Setup.exe",
+    "sha256": "cf856c7a1efc9cb11f4ddb08c534b7b1a8242e233d0890eaf024bdbd55d71c82",
+    "notes": "Reports aur bill save bohat tez. Bijli jane par kaam adhoora nahi rehta. Update se pehle data ki copy khud banti hai. PC cloud sync behtar: cloud sync wale PC ko update ke baad ek dafa Staff Phones / PC screen se dobara manzoor karein."
   },
   "min_build": 0
 }
