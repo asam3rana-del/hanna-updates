@@ -1,0 +1,17 @@
+{
+  "android": {
+    "version": "1.0.6",
+    "build": 6,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/foodmilk-6/app-release.apk",
+    "sha256": "6581a7639c08c08752e347d4133476d73aa49799ec65f36826d03b00a32fadc2",
+    "notes": "Reports aur bill save bohat tez. Bijli jane par kaam adhoora nahi rehta. Update se pehle data ki copy khud banti hai. PC cloud sync behtar: cloud sync wale PC ko update ke baad ek dafa Staff Phones / PC screen se dobara manzoor karein."
+  },
+  "windows": {
+    "version": "1.0.6",
+    "build": 6,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/foodmilk-6/HannaFoodMilkPOS-Setup.exe",
+    "sha256": "135712966c6d2b1b14f9b34f81fb9a1811ee5268023b3b1c66d9a468adba61ac",
+    "notes": "Reports aur bill save bohat tez. Bijli jane par kaam adhoora nahi rehta. Update se pehle data ki copy khud banti hai. PC cloud sync behtar: cloud sync wale PC ko update ke baad ek dafa Staff Phones / PC screen se dobara manzoor karein."
+  },
+  "min_build": 0
+}
