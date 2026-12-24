@@ -1,0 +1,17 @@
+{
+  "android": {
+    "version": "1.0.7",
+    "build": 7,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/property-7/app-release.apk",
+    "sha256": "282f337a38ef9f7bec0e12c82831718a5643df6fac36f6d4aaba15946d773bc7",
+    "notes": "Naya About page: Hanna monogram, support aur Hanna Software Series."
+  },
+  "windows": {
+    "version": "1.0.7",
+    "build": 7,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/property-7/HannaProperty-Setup.exe",
+    "sha256": "9b1a8ff6f412faf3b698366515832d80c7bb0c8736679522c2225f7baf445529",
+    "notes": "Naya About page: Hanna monogram, support aur Hanna Software Series."
+  },
+  "min_build": 0
+}
