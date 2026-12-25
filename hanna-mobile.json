@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.12",
-    "build": 12,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/mobile-12/app-release.apk",
-    "sha256": "58198a9b4492d83d2b623adc0bce97e9099bc2fc242b928ab67cdc55d12d4cc1",
-    "notes": "Reports aur bill save bohat tez. Bijli jane par kaam adhoora nahi rehta. Update se pehle data ki copy khud banti hai. PC cloud sync behtar: cloud sync wale PC ko update ke baad ek dafa Staff Phones / PC screen se dobara manzoor karein."
+    "version": "1.0.16",
+    "build": 16,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/mobile-16/app-release.apk",
+    "sha256": "16f34a4bfbbd07ca7345705dc9504b68bc1171b9ca64451cd81b144673b452f4",
+    "notes": "Settings kholne par app band hone ka masla theek. Purchase mein tayyar categories. Backup restore ke baad stock aur udhaar sab devices par ek jaisa rehta hai. Dukaan ke saare devices par yeh update lagayein."
   },
   "windows": {
-    "version": "1.0.12",
-    "build": 12,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/mobile-12/HannaMobilePOS-Setup.exe",
-    "sha256": "580c41a68814a098fede4bfd9f7262f6b3855e05e02e9d09c7f8f4c6d783615b",
-    "notes": "Reports aur bill save bohat tez. Bijli jane par kaam adhoora nahi rehta. Update se pehle data ki copy khud banti hai. PC cloud sync behtar: cloud sync wale PC ko update ke baad ek dafa Staff Phones / PC screen se dobara manzoor karein."
+    "version": "1.0.16",
+    "build": 16,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/mobile-16/HannaMobilePOS-Setup.exe",
+    "sha256": "a34066fbf7da5b76e12b8dbc37bf1160f443d726e9e136ce90bfe0377f74a28a",
+    "notes": "Settings kholne par app band hone ka masla theek. Purchase mein tayyar categories. Backup restore ke baad stock aur udhaar sab devices par ek jaisa rehta hai. Dukaan ke saare devices par yeh update lagayein."
   },
   "min_build": 0
 }
