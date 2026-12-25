@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.7",
-    "build": 7,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/agri-7/app-release.apk",
-    "sha256": "fba6ea6961e7995190759f754c45962809fe978c207ccaca92700bc09cd12d0d",
-    "notes": "Reports aur bill save bohat tez. Bijli jane par kaam adhoora nahi rehta. Update se pehle data ki copy khud banti hai. PC cloud sync behtar: cloud sync wale PC ko update ke baad ek dafa Staff Phones / PC screen se dobara manzoor karein."
+    "version": "1.0.11",
+    "build": 11,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/agri-11/app-release.apk",
+    "sha256": "ee4c2c29bd84fd573f3726e87a2c2e468086eacca62ff4f298b5c733de707a78",
+    "notes": "Settings kholne par app band hone ka masla theek. Purchase ke + se naya item company aur size ke saath seedha bill mein. Backup restore ke baad stock aur udhaar sab devices par ek jaisa rehta hai. Dukaan ke saare devices par yeh update lagayein."
   },
   "windows": {
-    "version": "1.0.7",
-    "build": 7,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/agri-7/HannaAgriPOS-Setup.exe",
-    "sha256": "3fcdccb30a8837a1b9e0cbab44e24ae94f6a7821b3430e22c8637b7de10d2698",
-    "notes": "Reports aur bill save bohat tez. Bijli jane par kaam adhoora nahi rehta. Update se pehle data ki copy khud banti hai. PC cloud sync behtar: cloud sync wale PC ko update ke baad ek dafa Staff Phones / PC screen se dobara manzoor karein."
+    "version": "1.0.11",
+    "build": 11,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/agri-11/HannaAgriPOS-Setup.exe",
+    "sha256": "af84f9f2fd1d3963d955db629f31599d04c681247d15ecb11065dce5edbce553",
+    "notes": "Settings kholne par app band hone ka masla theek. Purchase ke + se naya item company aur size ke saath seedha bill mein. Backup restore ke baad stock aur udhaar sab devices par ek jaisa rehta hai. Dukaan ke saare devices par yeh update lagayein."
   },
   "min_build": 0
 }
