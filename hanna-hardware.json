@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.11",
-    "build": 11,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/hardware-11/app-release.apk",
-    "sha256": "800e316854288f24c344bffff594310236f1742615809a4b3ba0858c178ec888",
-    "notes": "Reports aur bill save bohat tez. Bijli jane par kaam adhoora nahi rehta. Update se pehle data ki copy khud banti hai. PC cloud sync behtar: cloud sync wale PC ko update ke baad ek dafa Staff Phones / PC screen se dobara manzoor karein."
+    "version": "1.0.15",
+    "build": 15,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/hardware-15/app-release.apk",
+    "sha256": "770bf8784706d9bac328223d7e2c542c64ba0d983e83cd805b0030b2e11ec169",
+    "notes": "Settings kholne par app band hone ka masla theek. Purchase ke + se naya item company aur size ke saath seedha bill mein. Backup restore ke baad stock aur udhaar sab devices par ek jaisa rehta hai. Dukaan ke saare devices par yeh update lagayein."
   },
   "windows": {
-    "version": "1.0.11",
-    "build": 11,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/hardware-11/HannaHardwarePOS-Setup.exe",
-    "sha256": "9f88f1a68dd78c6b91c9afb60748a785bbc04ce8e41d99489ea776cdb748036d",
-    "notes": "Reports aur bill save bohat tez. Bijli jane par kaam adhoora nahi rehta. Update se pehle data ki copy khud banti hai. PC cloud sync behtar: cloud sync wale PC ko update ke baad ek dafa Staff Phones / PC screen se dobara manzoor karein."
+    "version": "1.0.15",
+    "build": 15,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/hardware-15/HannaHardwarePOS-Setup.exe",
+    "sha256": "6b5c72a49904f77f03538903a4b869799ade12a1018bf8a1280c29d7f5a4ca4c",
+    "notes": "Settings kholne par app band hone ka masla theek. Purchase ke + se naya item company aur size ke saath seedha bill mein. Backup restore ke baad stock aur udhaar sab devices par ek jaisa rehta hai. Dukaan ke saare devices par yeh update lagayein."
   },
   "min_build": 0
 }
