@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.16",
-    "build": 16,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/business-16/app-release.apk",
-    "sha256": "d37235f149d1743d6ea44d100a5f724e269bd952c4a64bdaa21da60fcc8c79ac",
-    "notes": "Article / design add karte waqt apna naya rang aur size banayein, aage ke liye yaad rehta hai. Items ke + se bhi rang aur size wala form khulta hai."
+    "version": "1.0.21",
+    "build": 21,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/business-21/app-release.apk",
+    "sha256": "c489df9957c540ef5b166134740ccf0d23f10369361a082fc26573ac36bd0cdb",
+    "notes": "Settings kholne par app band hone ka masla theek. Purchase ke + se naya maal poore form ke saath seedha bill mein. Backup restore ke baad stock aur udhaar sab devices par ek jaisa rehta hai. Dukaan ke saare devices par yeh update lagayein."
   },
   "windows": {
-    "version": "1.0.16",
-    "build": 16,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/business-16/HannaBusiness-Setup.exe",
-    "sha256": "e04619a16adbfd8c6ff8ab4bd1d125c892eb9e9547d0fe936c9ec52475714d17",
-    "notes": "Article / design add karte waqt apna naya rang aur size banayein, aage ke liye yaad rehta hai. Items ke + se bhi rang aur size wala form khulta hai."
+    "version": "1.0.21",
+    "build": 21,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/business-21/HannaBusiness-Setup.exe",
+    "sha256": "62c180aa7ec70125588e0c26c9f5da51211feb1a81450267bc95212bc134aa8f",
+    "notes": "Settings kholne par app band hone ka masla theek. Purchase ke + se naya maal poore form ke saath seedha bill mein. Backup restore ke baad stock aur udhaar sab devices par ek jaisa rehta hai. Dukaan ke saare devices par yeh update lagayein."
   },
   "min_build": 0
 }
