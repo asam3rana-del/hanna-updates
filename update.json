@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.109",
-    "build": 109,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/build-109/app-release.apk",
-    "sha256": "1ea87ccad66c5077279dc4dec6b966d3d2fd2e9e18b258ab3e192a32cf1b8ea6",
-    "notes": "Naya executive design: poori app navy aur sunehre rang mein. Customer screen par ek hi saaf 'Balance to collect', chalte aur band plan alag; Home par aaj ki wasooli; qist lete waqt 'baad mein baqi' foran nazar aata hai."
+    "version": "1.0.111",
+    "build": 111,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/build-111/app-release.apk",
+    "sha256": "488d59694280dd8cab755a0cdc36ced5aa7cafdfbfeaeb58b2a82087b561f633",
+    "notes": "Backup/restore behtar: background aur app ka backup ek saath nahi takrata; restore ke waqt sync ruk kar baad mein poora data dobara leti hai (devices ka hisaab barabar)."
   },
   "windows": {
-    "version": "1.0.109",
-    "build": 109,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/build-109/Hanna-Installment-Setup.exe",
-    "sha256": "d74dcb099a206b3ecb7b35e46ed26f975facf5acdfd02aab2e7b5ff4a5c63425",
-    "notes": "Naya executive design: poori app navy aur sunehre rang mein. Customer screen par ek hi saaf 'Balance to collect', chalte aur band plan alag; Home par aaj ki wasooli; qist lete waqt 'baad mein baqi' foran nazar aata hai."
+    "version": "1.0.111",
+    "build": 111,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/build-111/Hanna-Installment-Setup.exe",
+    "sha256": "ae5963890ba2e51cd48aeb6f90208bc1984866e45a8398193b5409b360bbb461",
+    "notes": "Backup/restore behtar: background aur app ka backup ek saath nahi takrata; restore ke waqt sync ruk kar baad mein poora data dobara leti hai (devices ka hisaab barabar)."
   },
   "min_build": 0
 }
