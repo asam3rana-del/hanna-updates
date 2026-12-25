@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.868",
-    "build": 868,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-868/app-release.apk",
-    "sha256": "5df190f73da1ed22c240abb00c147cd37898c08a30d18da29b86310c4f10b5cf",
-    "notes": ""
+    "version": "1.0.883",
+    "build": 883,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-883/app-release.apk",
+    "sha256": "cf621260caa487b4c77b73cd4a23d7294a5ba10464f33432110f3a2753c923c3",
+    "notes": "Naya dashboard (tablet/PC), Full Backup tez, purane backup khud saaf, party search mein sab naam, payment WhatsApp slip bill jaisi, backup/restore aur sync ki ghaltiyan theek"
   },
   "windows": {
-    "version": "1.0.868",
-    "build": 868,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-868/Hanna-POS-Setup.exe",
-    "sha256": "83bb9e09c4731dee759a8eef43ad6dccc230aaef31fa7d19e0e1898e98bf1b24",
-    "notes": ""
+    "version": "1.0.883",
+    "build": 883,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-883/Hanna-POS-Setup.exe",
+    "sha256": "69ccbbd310b395f1d55e89d2436df37d70d7b64cf606c73a38e695738db1df9b",
+    "notes": "Naya dashboard (tablet/PC), Full Backup tez, purane backup khud saaf, party search mein sab naam, payment WhatsApp slip bill jaisi, backup/restore aur sync ki ghaltiyan theek"
   },
   "min_build": 0
 }
