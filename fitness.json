@@ -1,16 +1,16 @@
 {
   "android": {
-    "version": "1.0.52",
-    "build": 52,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/fitness-52/app-release.apk",
-    "sha256": "ea7a82412c2690446a57d19193bd44264d770967b7b0bbb1ed5aa1f982adbf78",
+    "version": "1.0.55",
+    "build": 55,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/fitness-55/app-release.apk",
+    "sha256": "0aedff09fc2f4706a2680eb463e883028fb6139fce4dbf6b30adee15dc644885",
     "notes": "Naye features aur behtari"
   },
   "windows": {
-    "version": "1.0.52",
-    "build": 52,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/fitness-52/HannaFitness-Setup.exe",
-    "sha256": "8bb4ff777a9ed55c1c9e84900b5da0528638087454431c5fe37cd5b71613437d",
+    "version": "1.0.55",
+    "build": 55,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/fitness-55/HannaFitness-Setup.exe",
+    "sha256": "31871a065cead73588d35a9e74cb1f226164c634391121bad88c99e275720980",
     "notes": "Naye features aur behtari"
   },
   "min_build": 0
