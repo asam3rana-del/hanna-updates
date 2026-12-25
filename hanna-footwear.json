@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.53",
-    "build": 53,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/footwear-53/app-release.apk",
-    "sha256": "c9a04a981ad093ea5fa2e8c18ac49a9ca3b2135059bbb1b26909b52e7dd11d2d",
-    "notes": "Article add karte waqt apna naya rang aur naya size banayein, aage ke liye yaad rehta hai. Items ke + se bhi rang aur size wala form khulta hai."
+    "version": "1.0.56",
+    "build": 56,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/footwear-56/app-release.apk",
+    "sha256": "ada9d52dd5b6bc4372a733befc158e488f0698f2f3cc4c25a563f53944ecc6b8",
+    "notes": "Purchase ke + se naya article brand, category, rang aur size ke saath seedha bill mein. Saari tayyar categories. Backup restore ke baad stock aur udhaar sab devices par ek jaisa rehta hai. Dukaan ke saare devices par yeh update lagayein."
   },
   "windows": {
-    "version": "1.0.53",
-    "build": 53,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/footwear-53/HannaFootwear-Setup.exe",
-    "sha256": "e6805aae06d7dffef97e642c691f2ba1b11304043c61fc67183755fca41d101d",
-    "notes": "Article add karte waqt apna naya rang aur naya size banayein, aage ke liye yaad rehta hai. Items ke + se bhi rang aur size wala form khulta hai."
+    "version": "1.0.56",
+    "build": 56,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/footwear-56/HannaFootwear-Setup.exe",
+    "sha256": "d4801c2cee59893b7a1e4e0d89b88b4231ba6a653f6c71c1b444456f1e52944b",
+    "notes": "Purchase ke + se naya article brand, category, rang aur size ke saath seedha bill mein. Saari tayyar categories. Backup restore ke baad stock aur udhaar sab devices par ek jaisa rehta hai. Dukaan ke saare devices par yeh update lagayein."
   },
   "min_build": 0
 }
