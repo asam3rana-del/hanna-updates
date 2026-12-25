@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.6",
-    "build": 6,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/foodmilk-6/app-release.apk",
-    "sha256": "6581a7639c08c08752e347d4133476d73aa49799ec65f36826d03b00a32fadc2",
-    "notes": "Reports aur bill save bohat tez. Bijli jane par kaam adhoora nahi rehta. Update se pehle data ki copy khud banti hai. PC cloud sync behtar: cloud sync wale PC ko update ke baad ek dafa Staff Phones / PC screen se dobara manzoor karein."
+    "version": "1.0.10",
+    "build": 10,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/foodmilk-10/app-release.apk",
+    "sha256": "f2d71124ed3b48d629b80e8a47a7edd235bf5e576c280e53e4c68606c05b1992",
+    "notes": "Settings kholne par app band hone ka masla theek. Purchase mein tayyar categories. Backup restore ke baad stock aur udhaar sab devices par ek jaisa rehta hai. Dukaan ke saare devices par yeh update lagayein."
   },
   "windows": {
-    "version": "1.0.6",
-    "build": 6,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/foodmilk-6/HannaFoodMilkPOS-Setup.exe",
-    "sha256": "135712966c6d2b1b14f9b34f81fb9a1811ee5268023b3b1c66d9a468adba61ac",
-    "notes": "Reports aur bill save bohat tez. Bijli jane par kaam adhoora nahi rehta. Update se pehle data ki copy khud banti hai. PC cloud sync behtar: cloud sync wale PC ko update ke baad ek dafa Staff Phones / PC screen se dobara manzoor karein."
+    "version": "1.0.10",
+    "build": 10,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/foodmilk-10/HannaFoodMilkPOS-Setup.exe",
+    "sha256": "fe08c589c7266419569ee2850d8b8c29a2074f36c8c3d02c3eaff2541fe6b779",
+    "notes": "Settings kholne par app band hone ka masla theek. Purchase mein tayyar categories. Backup restore ke baad stock aur udhaar sab devices par ek jaisa rehta hai. Dukaan ke saare devices par yeh update lagayein."
   },
   "min_build": 0
 }
