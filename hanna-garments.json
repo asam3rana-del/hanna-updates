@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.14",
-    "build": 14,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/garments-14/app-release.apk",
-    "sha256": "e56b674b199cccbc5fba9c0163d6cdb111840137f6647f1572785b87e151e11a",
-    "notes": "Article add karte waqt apna naya rang aur naya size banayein, aage ke liye yaad rehta hai. Items ke + se bhi rang aur size wala form khulta hai."
+    "version": "1.0.17",
+    "build": 17,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/garments-17/app-release.apk",
+    "sha256": "31d2799e3cacf36cfa3706a1a6d58ab9f78bf6547be5d0ffb57d905e9c4da427",
+    "notes": "Purchase ke + se naya article brand, category, rang aur size ke saath seedha bill mein. Saari tayyar categories. Backup restore ke baad stock aur udhaar sab devices par ek jaisa rehta hai. Dukaan ke saare devices par yeh update lagayein."
   },
   "windows": {
-    "version": "1.0.14",
-    "build": 14,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/garments-14/HannaGarments-Setup.exe",
-    "sha256": "79e8df0d137e201af5d4241ed2230a9c93d763bd614a1f7ce7d41de9ccc37f5e",
-    "notes": "Article add karte waqt apna naya rang aur naya size banayein, aage ke liye yaad rehta hai. Items ke + se bhi rang aur size wala form khulta hai."
+    "version": "1.0.17",
+    "build": 17,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/garments-17/HannaGarments-Setup.exe",
+    "sha256": "aa59f459c056672ce86dbfabb7915e393682b50eabe90c01e66351ec2c929466",
+    "notes": "Purchase ke + se naya article brand, category, rang aur size ke saath seedha bill mein. Saari tayyar categories. Backup restore ke baad stock aur udhaar sab devices par ek jaisa rehta hai. Dukaan ke saare devices par yeh update lagayein."
   },
   "min_build": 0
 }
