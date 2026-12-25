@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.18",
-    "build": 18,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/cloth-18/app-release.apk",
-    "sha256": "93278ffe7a960ecc259e5c92c1846431e5652e880d8c210cac9e554b0e402b91",
-    "notes": "Design add karte waqt apna naya rang banayein, aage ke liye yaad rehta hai. Aam rang ab ek tap se. Items ke + se bhi rangon wala form khulta hai."
+    "version": "1.0.23",
+    "build": 23,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/cloth-23/app-release.apk",
+    "sha256": "2f230630b95a730265fc379d399221cbc37ba33b3c71a869bad1c0ee6c4c6b15",
+    "notes": "Purchase ke + se naya design rangon ke saath seedha bill mein. Saari tayyar categories. Backup restore ke baad stock aur udhaar sab devices par ek jaisa rehta hai. Dukaan ke saare devices par yeh update lagayein."
   },
   "windows": {
-    "version": "1.0.18",
-    "build": 18,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/cloth-18/HannaCloth-Setup.exe",
-    "sha256": "dcab90c90f087d4f26c14ec00266df10d3db98b351e67dee945ff9605af39f7b",
-    "notes": "Design add karte waqt apna naya rang banayein, aage ke liye yaad rehta hai. Aam rang ab ek tap se. Items ke + se bhi rangon wala form khulta hai."
+    "version": "1.0.23",
+    "build": 23,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/cloth-23/HannaCloth-Setup.exe",
+    "sha256": "ad7d77a091a716e90637fb2534f3b5c505598024e9308e659282a6a3e3eef3a4",
+    "notes": "Purchase ke + se naya design rangon ke saath seedha bill mein. Saari tayyar categories. Backup restore ke baad stock aur udhaar sab devices par ek jaisa rehta hai. Dukaan ke saare devices par yeh update lagayein."
   },
   "min_build": 0
 }
