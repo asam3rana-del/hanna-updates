@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.21",
-    "build": 21,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/business-21/app-release.apk",
-    "sha256": "c489df9957c540ef5b166134740ccf0d23f10369361a082fc26573ac36bd0cdb",
-    "notes": "Settings kholne par app band hone ka masla theek. Purchase ke + se naya maal poore form ke saath seedha bill mein. Backup restore ke baad stock aur udhaar sab devices par ek jaisa rehta hai. Dukaan ke saare devices par yeh update lagayein."
+    "version": "1.0.28",
+    "build": 28,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/business-28/app-release.apk",
+    "sha256": "f653663cb603e887289fe8aace5e2b2e1bad79a72d96e99a412a0b6c3acc7fbe",
+    "notes": "Sync behtar: payment do dafa nahi banti, mitai hui cheez wapas nahi aati, kuch naya na ho to internet kam lagta hai. Dashboard ka Classic andaaz aur 7 naye rang (Settings > Appearance). PC par cloud login aur do column settings. Naya karobar: Cola / Bottle Agency. About mein Error log. Dukaan ke saare devices par yeh update lagayein."
   },
   "windows": {
-    "version": "1.0.21",
-    "build": 21,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/business-21/HannaBusiness-Setup.exe",
-    "sha256": "62c180aa7ec70125588e0c26c9f5da51211feb1a81450267bc95212bc134aa8f",
-    "notes": "Settings kholne par app band hone ka masla theek. Purchase ke + se naya maal poore form ke saath seedha bill mein. Backup restore ke baad stock aur udhaar sab devices par ek jaisa rehta hai. Dukaan ke saare devices par yeh update lagayein."
+    "version": "1.0.28",
+    "build": 28,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/business-28/HannaBusiness-Setup.exe",
+    "sha256": "8ef52b820f8ebe771cd27e57a21dd2de2ae09ba56e01517f715c12f0954ac877",
+    "notes": "Sync behtar: payment do dafa nahi banti, mitai hui cheez wapas nahi aati, kuch naya na ho to internet kam lagta hai. Dashboard ka Classic andaaz aur 7 naye rang (Settings > Appearance). PC par cloud login aur do column settings. Naya karobar: Cola / Bottle Agency. About mein Error log. Dukaan ke saare devices par yeh update lagayein."
   },
   "min_build": 0
 }
