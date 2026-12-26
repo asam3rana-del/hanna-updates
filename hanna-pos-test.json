@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.892",
-    "build": 892,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-892/app-release.apk",
-    "sha256": "aea3fbe881d53eb4c5943dd4fdb49b4ac3322377f063e6a34068ef33317cd598",
-    "notes": "Dohri payment ka masla theek (sync), naya colour Midnight Ice, Cleanup Payments galle ki dohri entry bhi hataye"
+    "version": "1.0.902",
+    "build": 902,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-902/app-release.apk",
+    "sha256": "bbed6feef585c638e667a15248691f9273d7c785eb09758327b04507610c2a98",
+    "notes": "Dohri payment theek, Midnight Ice colour, restore ke baad purani sale dobara cloud par nahi, ek mana entry baqi sync na roke, pakka cloud login (PC), naya phone app se manzoor (Staff Phones)"
   },
   "windows": {
-    "version": "1.0.892",
-    "build": 892,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-892/Hanna-POS-Setup.exe",
-    "sha256": "bb5eccc6b2a497915963f4bde71b148810cae38618463c005b07c985a2682ef8",
-    "notes": "Dohri payment ka masla theek (sync), naya colour Midnight Ice, Cleanup Payments galle ki dohri entry bhi hataye"
+    "version": "1.0.902",
+    "build": 902,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-902/Hanna-POS-Setup.exe",
+    "sha256": "cd72f0ef8c0984c0e75e5cf0763423f9c057ce0bc9b44b6547e2492f5e285222",
+    "notes": "Dohri payment theek, Midnight Ice colour, restore ke baad purani sale dobara cloud par nahi, ek mana entry baqi sync na roke, pakka cloud login (PC), naya phone app se manzoor (Staff Phones)"
   },
   "min_build": 0
 }
