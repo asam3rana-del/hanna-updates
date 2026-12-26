@@ -1,0 +1,17 @@
+{
+  "android": {
+    "version": "1.0.7",
+    "build": 7,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/agency-7/app-release.apk",
+    "sha256": "c5f4d82e8f66835f47f4f611fc0b8bdb86231103e5b2601f46eb93be6b5ad611",
+    "notes": "Hanna Agency: order, bill, gaari, collection, ledger aur daily report. Sync behtar: payment do dafa nahi banti. Ek order ke do bill ban jayein to office ko laal warning. Salesman ki had. Saare devices par yeh update lagayein."
+  },
+  "windows": {
+    "version": "1.0.7",
+    "build": 7,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/agency-7/HannaAgency-Setup.exe",
+    "sha256": "024f46484f71e70edf5779d3d5ba1d4e033816f44c59c6efee8cb600ae65d640",
+    "notes": "Hanna Agency: order, bill, gaari, collection, ledger aur daily report. Sync behtar: payment do dafa nahi banti. Ek order ke do bill ban jayein to office ko laal warning. Salesman ki had. Saare devices par yeh update lagayein."
+  },
+  "min_build": 0
+}
