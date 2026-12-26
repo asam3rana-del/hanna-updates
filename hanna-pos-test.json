@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.883",
-    "build": 883,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-883/app-release.apk",
-    "sha256": "cf621260caa487b4c77b73cd4a23d7294a5ba10464f33432110f3a2753c923c3",
-    "notes": "Naya dashboard (tablet/PC), Full Backup tez, purane backup khud saaf, party search mein sab naam, payment WhatsApp slip bill jaisi, backup/restore aur sync ki ghaltiyan theek"
+    "version": "1.0.892",
+    "build": 892,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-892/app-release.apk",
+    "sha256": "aea3fbe881d53eb4c5943dd4fdb49b4ac3322377f063e6a34068ef33317cd598",
+    "notes": "Dohri payment ka masla theek (sync), naya colour Midnight Ice, Cleanup Payments galle ki dohri entry bhi hataye"
   },
   "windows": {
-    "version": "1.0.883",
-    "build": 883,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-883/Hanna-POS-Setup.exe",
-    "sha256": "69ccbbd310b395f1d55e89d2436df37d70d7b64cf606c73a38e695738db1df9b",
-    "notes": "Naya dashboard (tablet/PC), Full Backup tez, purane backup khud saaf, party search mein sab naam, payment WhatsApp slip bill jaisi, backup/restore aur sync ki ghaltiyan theek"
+    "version": "1.0.892",
+    "build": 892,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-892/Hanna-POS-Setup.exe",
+    "sha256": "bb5eccc6b2a497915963f4bde71b148810cae38618463c005b07c985a2682ef8",
+    "notes": "Dohri payment ka masla theek (sync), naya colour Midnight Ice, Cleanup Payments galle ki dohri entry bhi hataye"
   },
   "min_build": 0
 }
