@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.111",
-    "build": 111,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/build-111/app-release.apk",
-    "sha256": "488d59694280dd8cab755a0cdc36ced5aa7cafdfbfeaeb58b2a82087b561f633",
-    "notes": "Backup/restore behtar: background aur app ka backup ek saath nahi takrata; restore ke waqt sync ruk kar baad mein poora data dobara leti hai (devices ka hisaab barabar)."
+    "version": "1.0.114",
+    "build": 114,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/build-114/app-release.apk",
+    "sha256": "befb6690576f4e3cddc82021e658380b1746d5acbe3c3852c4a776eba8f6d5ef",
+    "notes": "Sync behtar: payment / galla ki dohri entry nahi banti, Cleanup Payments dohri cash bhi hataye; doosre device ka delete aap ki pending payment nahi mitata."
   },
   "windows": {
-    "version": "1.0.111",
-    "build": 111,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/build-111/Hanna-Installment-Setup.exe",
-    "sha256": "ae5963890ba2e51cd48aeb6f90208bc1984866e45a8398193b5409b360bbb461",
-    "notes": "Backup/restore behtar: background aur app ka backup ek saath nahi takrata; restore ke waqt sync ruk kar baad mein poora data dobara leti hai (devices ka hisaab barabar)."
+    "version": "1.0.114",
+    "build": 114,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/build-114/Hanna-Installment-Setup.exe",
+    "sha256": "aae0b57062f2506275a1df623d2554dcebc5aec5e240aaba7daff1025897096b",
+    "notes": "Sync behtar: payment / galla ki dohri entry nahi banti, Cleanup Payments dohri cash bhi hataye; doosre device ka delete aap ki pending payment nahi mitata."
   },
   "min_build": 0
 }
