@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.902",
-    "build": 902,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-902/app-release.apk",
-    "sha256": "bbed6feef585c638e667a15248691f9273d7c785eb09758327b04507610c2a98",
-    "notes": "Dohri payment theek, Midnight Ice colour, restore ke baad purani sale dobara cloud par nahi, ek mana entry baqi sync na roke, pakka cloud login (PC), naya phone app se manzoor (Staff Phones)"
+    "version": "1.0.911",
+    "build": 911,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-911/app-release.apk",
+    "sha256": "50746849be93f00ee3515d227eb12fe7172b0c826e38ca898889396d0ee86d20",
+    "notes": "Loan (Deposit / Loan) wapas \u2014 Settings > Extra sections. Zakat payment edit + delete. Hisaab ki janch (dono devices ka farq). Bill par customer ke diye zyada paise purane udhaar mein jama / change."
   },
   "windows": {
-    "version": "1.0.902",
-    "build": 902,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-902/Hanna-POS-Setup.exe",
-    "sha256": "cd72f0ef8c0984c0e75e5cf0763423f9c057ce0bc9b44b6547e2492f5e285222",
-    "notes": "Dohri payment theek, Midnight Ice colour, restore ke baad purani sale dobara cloud par nahi, ek mana entry baqi sync na roke, pakka cloud login (PC), naya phone app se manzoor (Staff Phones)"
+    "version": "1.0.911",
+    "build": 911,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-911/Hanna-POS-Setup.exe",
+    "sha256": "4d657d01e240b204a78721265750a2ff5861b312c5f2c5e6f9db90324a88da49",
+    "notes": "Loan (Deposit / Loan) wapas \u2014 Settings > Extra sections. Zakat payment edit + delete. Hisaab ki janch (dono devices ka farq). Bill par customer ke diye zyada paise purane udhaar mein jama / change."
   },
   "min_build": 0
 }
