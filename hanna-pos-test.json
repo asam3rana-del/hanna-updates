@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.911",
-    "build": 911,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-911/app-release.apk",
-    "sha256": "50746849be93f00ee3515d227eb12fe7172b0c826e38ca898889396d0ee86d20",
-    "notes": "Loan (Deposit / Loan) wapas \u2014 Settings > Extra sections. Zakat payment edit + delete. Hisaab ki janch (dono devices ka farq). Bill par customer ke diye zyada paise purane udhaar mein jama / change."
+    "version": "1.0.913",
+    "build": 913,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-913/app-release.apk",
+    "sha256": "3be399718ca3044527d97f82aea7bed17d27b3e90d20186a3c3892110d0c027b",
+    "notes": "Loan (Deposit / Loan) wapas \u2014 Settings > Extra sections. Zakat payment edit + delete. Sale bill ke baad Done => wapas dashboard. Hisaab ki janch. Zyada diye paise purane udhaar mein jama. Dohri payment fix, restore + sync behtar, Staff Phones manzoori, PC cloud login, Midnight Ice theme."
   },
   "windows": {
-    "version": "1.0.911",
-    "build": 911,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-911/Hanna-POS-Setup.exe",
-    "sha256": "4d657d01e240b204a78721265750a2ff5861b312c5f2c5e6f9db90324a88da49",
-    "notes": "Loan (Deposit / Loan) wapas \u2014 Settings > Extra sections. Zakat payment edit + delete. Hisaab ki janch (dono devices ka farq). Bill par customer ke diye zyada paise purane udhaar mein jama / change."
+    "version": "1.0.913",
+    "build": 913,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-913/Hanna-POS-Setup.exe",
+    "sha256": "f43ad688f4a446c92630ad785ba5a00cc3cb3a72bfa85bca4861609b0c854423",
+    "notes": "Loan (Deposit / Loan) wapas \u2014 Settings > Extra sections. Zakat payment edit + delete. Sale bill ke baad Done => wapas dashboard. Hisaab ki janch. Zyada diye paise purane udhaar mein jama. Dohri payment fix, restore + sync behtar, Staff Phones manzoori, PC cloud login, Midnight Ice theme."
   },
   "min_build": 0
 }
