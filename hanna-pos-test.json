@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.913",
-    "build": 913,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-913/app-release.apk",
-    "sha256": "3be399718ca3044527d97f82aea7bed17d27b3e90d20186a3c3892110d0c027b",
-    "notes": "Loan (Deposit / Loan) wapas \u2014 Settings > Extra sections. Zakat payment edit + delete. Sale bill ke baad Done => wapas dashboard. Hisaab ki janch. Zyada diye paise purane udhaar mein jama. Dohri payment fix, restore + sync behtar, Staff Phones manzoori, PC cloud login, Midnight Ice theme."
+    "version": "1.0.916",
+    "build": 916,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-916/app-release.apk",
+    "sha256": "146a4b9e8559af54534773141d918c11f805a7c5a431f5ea1e0b1135a4ba4049",
+    "notes": "Rangeen dashboard aazmaish: sirf code wali dukaan par chalta hai, baqi sab pehle jaisa."
   },
   "windows": {
-    "version": "1.0.913",
-    "build": 913,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-913/Hanna-POS-Setup.exe",
-    "sha256": "f43ad688f4a446c92630ad785ba5a00cc3cb3a72bfa85bca4861609b0c854423",
-    "notes": "Loan (Deposit / Loan) wapas \u2014 Settings > Extra sections. Zakat payment edit + delete. Sale bill ke baad Done => wapas dashboard. Hisaab ki janch. Zyada diye paise purane udhaar mein jama. Dohri payment fix, restore + sync behtar, Staff Phones manzoori, PC cloud login, Midnight Ice theme."
+    "version": "1.0.916",
+    "build": 916,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-916/Hanna-POS-Setup.exe",
+    "sha256": "4c5ddb144b675907c5cb7cc11321a1c6ec6bf973bccb60ace0d946d2d53a04b4",
+    "notes": "Rangeen dashboard aazmaish: sirf code wali dukaan par chalta hai, baqi sab pehle jaisa."
   },
   "min_build": 0
 }
