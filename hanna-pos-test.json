@@ -1,17 +1,17 @@
 {
   "android": {
-    "version": "1.0.916",
-    "build": 916,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-916/app-release.apk",
-    "sha256": "146a4b9e8559af54534773141d918c11f805a7c5a431f5ea1e0b1135a4ba4049",
-    "notes": "Rangeen dashboard aazmaish: sirf code wali dukaan par chalta hai, baqi sab pehle jaisa."
+    "version": "1.0.921",
+    "build": 921,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-921/app-release.apk",
+    "sha256": "ca8c27dd3e3992bccb3e9db39efecd5041d43f9c19911c349f33903668621291",
+    "notes": "Payment reminder ke neeche ab dukaan ke maalik aur dukaan ka naam (Shop setup se). Dashboard par tareekh wali line chhote phone par theek."
   },
   "windows": {
-    "version": "1.0.916",
-    "build": 916,
-    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-916/Hanna-POS-Setup.exe",
-    "sha256": "4c5ddb144b675907c5cb7cc11321a1c6ec6bf973bccb60ace0d946d2d53a04b4",
-    "notes": "Rangeen dashboard aazmaish: sirf code wali dukaan par chalta hai, baqi sab pehle jaisa."
+    "version": "1.0.921",
+    "build": 921,
+    "url": "https://github.com/asam3rana-del/hanna-updates/releases/download/pos-build-921/Hanna-POS-Setup.exe",
+    "sha256": "dc928fb6ae725bfe1f4f6cb7f1a1393eefad2b1eea09220dd3754f1882d119f4",
+    "notes": "Payment reminder ke neeche ab dukaan ke maalik aur dukaan ka naam (Shop setup se). Dashboard par tareekh wali line chhote phone par theek."
   },
   "min_build": 0
 }
